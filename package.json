@@ -1,0 +1,30 @@
+{
+  "name": "create-sveltekitslides",
+  "version": "0.1.0",
+  "description": "Scaffold a SvelteKit slide deck: above-the-fold slide, scroll-down rehearsal notes, presentation timer, pace bar, QR code, optional phone-laptop sync. Walks you through a presenter interview and bakes the answers into a PROMPT.md so an LLM can finish drafting the deck.",
+  "type": "module",
+  "author": "Andrew Gauger",
+  "license": "MIT",
+  "bin": {
+    "create-sveltekitslides": "bin/index.js"
+  },
+  "files": [
+    "bin",
+    "templates",
+    "qrgen/crate/Cargo.toml",
+    "qrgen/crate/Cargo.lock",
+    "qrgen/crate/src",
+    "qrgen/build.js",
+    "README.md"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/AndyGauge/create-sveltekitslides.git"
+  },
+  "dependencies": {
+    "prompts": "^2.4.2"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
